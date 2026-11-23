@@ -1,20 +1,7 @@
 {
   "source": "https://www.nawy.com/new-launches",
-  "fetchedAt": "2026-11-12T12:10:05.479Z",
+  "fetchedAt": "2026-11-23T14:00:06.161Z",
   "launches": [
-    {
-      "id": 1891,
-      "name": "Alam Al Roum",
-      "nameAr": "علم الروم",
-      "area": "Alam Al Roum",
-      "areaAr": "علم الروم",
-      "developer": "Qatari Diar",
-      "developerAr": "الديار القطرية",
-      "imageUrl": "https://prod-images.nawy.com/processed/inventory/compounds/1891/gallery/Screenshot%202026-09-03%20164612/high.webp",
-      "minPrice": 0,
-      "currency": "EGP",
-      "href": "https://www.nawy.com/compound/1891-alam-al-roum"
-    },
     {
       "id": 2138,
       "name": "Vallis",
@@ -37,22 +24,9 @@
       "developer": "SODIC",
       "developerAr": "سوديك",
       "imageUrl": "https://prod-images.nawy.com/processed/inventory/compounds/2726/gallery/The%20Lake/high.webp",
-      "minPrice": 10928000,
+      "minPrice": 12215000,
       "currency": "EGP",
       "href": "https://www.nawy.com/compound/2726-the-lakes-sodic"
-    },
-    {
-      "id": 2760,
-      "name": "Befit living",
-      "nameAr": "بيفت ليفنج",
-      "area": "Mostakbal City",
-      "areaAr": "مدينة المستقبل",
-      "developer": "Paragon Adeer",
-      "developerAr": "باراجون أدير",
-      "imageUrl": "https://prod-images.nawy.com/processed/inventory/compounds/2760/cover-images/Befit%20living/high.webp",
-      "minPrice": 3600000,
-      "currency": "EGP",
-      "href": "https://www.nawy.com/compound/2760-befit-living"
     },
     {
       "id": 1846,
@@ -81,30 +55,43 @@
       "href": "https://www.nawy.com/compound/2714-waterway-west"
     },
     {
-      "id": 2791,
-      "name": "ORB Towers",
-      "nameAr": "أبراج اورب",
-      "area": "El Sheikh Zayed",
-      "areaAr": "الشيخ زايد",
-      "developer": "Nations Of Sky",
-      "developerAr": "نيشنز أوف سكاي للتطوير العقاري",
-      "imageUrl": "https://prod-images.nawy.com/processed/inventory/compounds/2791/gallery/Luxury%20Blue-Gray%20Ribbed%20ORB%20Branding/high.webp",
-      "minPrice": 13600000,
+      "id": 2867,
+      "name": "Gardens",
+      "nameAr": "جاردنز",
+      "area": "New Capital City",
+      "areaAr": "العاصمة الإدارية الجديدة",
+      "developer": "Modon Egypt",
+      "developerAr": " مدن مصر للتطوير العقاري",
+      "imageUrl": "https://s3.eu-central-1.amazonaws.com/prod.images.cooingestate.com/launches/cover_images/6af040b562f4d5e7de94c80f/Gardens_16x9.jpg",
+      "minPrice": 3100000,
       "currency": "EGP",
-      "href": "https://www.nawy.com/compound/2791-orb-towers"
+      "href": "https://www.nawy.com/compound/2867-gardens"
     },
     {
-      "id": 2816,
-      "name": "Club walk",
-      "nameAr": "كلوب ووك",
-      "area": "New Sphinx",
-      "areaAr": "سفنكس الجديدة",
-      "developer": "AlKarma Developments",
-      "developerAr": "الكارمه للتطوير العقاري",
-      "imageUrl": "https://s3.eu-central-1.amazonaws.com/prod.images.cooingestate.com/launches/cover_images/6ad8c65d7358d722b6426c22/La%20Manga%20Luxury%20Homecoming.png",
-      "minPrice": 3500000,
+      "id": 2880,
+      "name": "Sunray Lagoons Residences",
+      "nameAr": "صن راي لاجونز ريزيدنس",
+      "area": "Alam Al Roum",
+      "areaAr": "علم الروم",
+      "developer": "Qatari Diar",
+      "developerAr": "الديار القطرية",
+      "imageUrl": "https://s3.eu-central-1.amazonaws.com/prod.images.cooingestate.com/launches/cover_images/6af96eebdf0a3b6220ff411f/Alam%20Al%20Roum%20Lagoon%20Residences.png",
+      "minPrice": 8560000,
       "currency": "EGP",
-      "href": "https://www.nawy.com/compound/2816-club-walk"
+      "href": "https://www.nawy.com/compound/2880-sunray-lagoons-residences"
+    },
+    {
+      "id": 2109,
+      "name": "Yemm Links Villas",
+      "nameAr": "يم لينكس فيلاز",
+      "area": "Ras El Hekma",
+      "areaAr": "رأس الحكمة",
+      "developer": "Modon ",
+      "developerAr": " مدن",
+      "imageUrl": "https://prod-images.nawy.com/processed/inventory/compounds/2109/gallery/Screenshot%202026-04-26%20155018/high.webp",
+      "minPrice": 0,
+      "currency": "EGP",
+      "href": "https://www.nawy.com/compound/2109-yemm-links-villas"
     },
     {
       "id": 2828,
@@ -133,17 +120,69 @@
       "href": "https://www.nawy.com/compound/2848-u-nurai"
     },
     {
-      "id": 2867,
-      "name": "Gardens",
-      "nameAr": "جاردنز",
-      "area": "New Capital City",
-      "areaAr": "العاصمة الإدارية الجديدة",
-      "developer": "Modon Egypt",
-      "developerAr": " مدن مصر للتطوير العقاري",
-      "imageUrl": "https://s3.eu-central-1.amazonaws.com/prod.images.cooingestate.com/launches/cover_images/6af040b562f4d5e7de94c80f/Gardens_16x9.jpg",
-      "minPrice": 3100000,
+      "id": 2885,
+      "name": "Collage Seasons",
+      "nameAr": "كولاج سيزونز",
+      "area": "New Cairo",
+      "areaAr": "القاهرة الجديدة",
+      "developer": "PRE Group",
+      "developerAr": "بي أر إي للتطوير العقاري",
+      "imageUrl": "https://prod-images.nawy.com/processed/inventory/compounds/2885/gallery/Elegant%20Burgundy%20Brooks%20Title%20Slide/high.webp",
+      "minPrice": 3300000,
       "currency": "EGP",
-      "href": "https://www.nawy.com/compound/2867-gardens"
+      "href": "https://www.nawy.com/compound/2885-collage-seasons"
+    },
+    {
+      "id": 2881,
+      "name": "The Central Park",
+      "nameAr": "ذا سنترال بارك",
+      "area": "Northern Expansion",
+      "areaAr": "التوسعات الشمالية",
+      "developer": "Mountain View",
+      "developerAr": "ماونتن فيو",
+      "imageUrl": "https://s3.eu-central-1.amazonaws.com/prod.images.cooingestate.com/launches/cover_images/6af978c1df0a3b6220ff56d2/Mountain%20View%20Central%20Park%20Branding.png",
+      "minPrice": 13500000,
+      "currency": "EGP",
+      "href": "https://www.nawy.com/compound/2881-the-central-park"
+    },
+    {
+      "id": 2879,
+      "name": "Levora Tower",
+      "nameAr": "ليفورا تاور",
+      "area": "6th settlement",
+      "areaAr": "التجمع السادس",
+      "developer": "Ora Developers",
+      "developerAr": "اورا للتطوير العقاري",
+      "imageUrl": "https://s3.eu-central-1.amazonaws.com/prod.images.cooingestate.com/launches/cover_images/6af5ad90c8ed60eaddd002a5/Levora%20Tower%20Luxury%20Residences.png",
+      "minPrice": 13500000,
+      "currency": "EGP",
+      "href": "https://www.nawy.com/compound/2879-levora-tower"
+    },
+    {
+      "id": 1637,
+      "name": "The Village Views",
+      "nameAr": "ذا فيلدج فيوز",
+      "area": "El Sheikh Zayed",
+      "areaAr": "الشيخ زايد",
+      "developer": "Ora Developers",
+      "developerAr": "اورا للتطوير العقاري",
+      "imageUrl": "https://prod-images.nawy.com/processed/compound/cover_image/1637/high.webp",
+      "minPrice": 6400000,
+      "currency": "EGP",
+      "href": "https://www.nawy.com/compound/1637-the-village-views"
+    },
+    {
+      "id": 1095,
+      "name": "Ranches",
+      "nameAr": "رانشز",
+      "area": "6th of October City",
+      "areaAr": "مدينة السادس من أكتوبر",
+      "developer": "Dorra Group",
+      "developerAr": "دره جروب",
+      "imageUrl": "https://s3.eu-central-1.amazonaws.com/prod.images.cooingestate.com/launches/cover_images/6ad4dd1e116ba9a54e643409/Dorra%20Ranches.png",
+      "minPrice": 24000000,
+      "currency": "EGP",
+      "href": "https://www.nawy.com/compound/1095-ranches"
     },
     {
       "id": 2827,
@@ -185,19 +224,6 @@
       "href": "https://www.nawy.com/compound/2796-la-verde-signature"
     },
     {
-      "id": 1095,
-      "name": "Ranches",
-      "nameAr": "رانشز",
-      "area": "6th of October City",
-      "areaAr": "مدينة السادس من أكتوبر",
-      "developer": "Dorra Group",
-      "developerAr": "دره جروب",
-      "imageUrl": "https://s3.eu-central-1.amazonaws.com/prod.images.cooingestate.com/launches/cover_images/6ad4dd1e116ba9a54e643409/Dorra%20Ranches.png",
-      "minPrice": 24000000,
-      "currency": "EGP",
-      "href": "https://www.nawy.com/compound/1095-ranches"
-    },
-    {
       "id": 2343,
       "name": "CommonHaus",
       "nameAr": "كومن هاوس",
@@ -235,19 +261,6 @@
       "minPrice": 5700000,
       "currency": "EGP",
       "href": "https://www.nawy.com/compound/1809-do"
-    },
-    {
-      "id": 1426,
-      "name": "Glen",
-      "nameAr": "جلين",
-      "area": "6th settlement",
-      "areaAr": "التجمع السادس",
-      "developer": "IL Cazar Developments",
-      "developerAr": "  الكازار ديفلوبمنت",
-      "imageUrl": "https://prod-images.nawy.com/processed/compound_image/image/10716/high.webp",
-      "minPrice": 0,
-      "currency": "",
-      "href": "https://www.nawy.com/compound/1426-glen"
     }
   ]
 }
