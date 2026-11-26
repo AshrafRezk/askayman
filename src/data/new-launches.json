@@ -1,6 +1,6 @@
 {
   "source": "https://www.nawy.com/new-launches",
-  "fetchedAt": "2026-11-25T13:52:38.748Z",
+  "fetchedAt": "2026-11-26T13:31:54.071Z",
   "launches": [
     {
       "id": 2138,
@@ -14,6 +14,19 @@
       "minPrice": 3696000,
       "currency": "EGP",
       "href": "https://www.nawy.com/compound/2138-vallis"
+    },
+    {
+      "id": 2726,
+      "name": "The Lakes Sodic East",
+      "nameAr": "ذا ليكس سوديك ايست",
+      "area": "New Heliopolis",
+      "areaAr": "هيليوبوليس الجديدة",
+      "developer": "SODIC",
+      "developerAr": "سوديك",
+      "imageUrl": "https://prod-images.nawy.com/processed/inventory/compounds/2726/gallery/The%20Lake/high.webp",
+      "minPrice": 11224000,
+      "currency": "EGP",
+      "href": "https://www.nawy.com/compound/2726-the-lakes-sodic"
     },
     {
       "id": 1846,
@@ -42,17 +55,17 @@
       "href": "https://www.nawy.com/compound/2714-waterway-west"
     },
     {
-      "id": 2827,
-      "name": "Katameya 40",
-      "nameAr": "قطامية 40",
-      "area": "New Cairo",
-      "areaAr": "القاهرة الجديدة",
-      "developer": "Katameya Group",
-      "developerAr": "قطامية جروب",
-      "imageUrl": "https://s3.eu-central-1.amazonaws.com/prod.images.cooingestate.com/launches/cover_images/6adf276eed41140720ef7fa6/Katameya%2040.jpg",
-      "minPrice": 11250000,
+      "id": 2867,
+      "name": "Gardens",
+      "nameAr": "جاردنز",
+      "area": "New Capital City",
+      "areaAr": "العاصمة الإدارية الجديدة",
+      "developer": "Modon Egypt",
+      "developerAr": " مدن مصر للتطوير العقاري",
+      "imageUrl": "https://s3.eu-central-1.amazonaws.com/prod.images.cooingestate.com/launches/cover_images/6af040b562f4d5e7de94c80f/Gardens_16x9.jpg",
+      "minPrice": 3100000,
       "currency": "EGP",
-      "href": "https://www.nawy.com/compound/2827-katameya-40"
+      "href": "https://www.nawy.com/compound/2867-gardens"
     },
     {
       "id": 2109,
@@ -107,19 +120,6 @@
       "href": "https://www.nawy.com/compound/2885-collage-seasons"
     },
     {
-      "id": 2881,
-      "name": "The Central Park",
-      "nameAr": "ذا سنترال بارك",
-      "area": "Northern Expansion",
-      "areaAr": "التوسعات الشمالية",
-      "developer": "Mountain View",
-      "developerAr": "ماونتن فيو",
-      "imageUrl": "https://s3.eu-central-1.amazonaws.com/prod.images.cooingestate.com/launches/cover_images/6af978c1df0a3b6220ff56d2/Mountain%20View%20Central%20Park%20Branding.png",
-      "minPrice": 13500000,
-      "currency": "EGP",
-      "href": "https://www.nawy.com/compound/2881-the-central-park"
-    },
-    {
       "id": 2879,
       "name": "Levora Tower",
       "nameAr": "ليفورا تاور",
@@ -146,17 +146,17 @@
       "href": "https://www.nawy.com/compound/1637-the-village-views"
     },
     {
-      "id": 2867,
-      "name": "Gardens",
-      "nameAr": "جاردنز",
-      "area": "New Capital City",
-      "areaAr": "العاصمة الإدارية الجديدة",
-      "developer": "Modon Egypt",
-      "developerAr": " مدن مصر للتطوير العقاري",
-      "imageUrl": "https://s3.eu-central-1.amazonaws.com/prod.images.cooingestate.com/launches/cover_images/6af040b562f4d5e7de94c80f/Gardens_16x9.jpg",
-      "minPrice": 3100000,
+      "id": 2908,
+      "name": "T.Lake West",
+      "nameAr": "تي ليك ويست",
+      "area": "New Zayed",
+      "areaAr": "الشيخ زايد الجديدة",
+      "developer": "Cairo Capital Developments",
+      "developerAr": "كايرو كابيتال للتطوير العقاري",
+      "imageUrl": "https://s3.eu-central-1.amazonaws.com/prod.images.cooingestate.com/launches/cover_images/6b06f5b2fa0c974e5ddd2356/TLakewest_16x9.jpg",
+      "minPrice": 0,
       "currency": "EGP",
-      "href": "https://www.nawy.com/compound/2867-gardens"
+      "href": "https://www.nawy.com/compound/2908-tlake-west"
     },
     {
       "id": 1095,
@@ -172,17 +172,17 @@
       "href": "https://www.nawy.com/compound/1095-ranches"
     },
     {
-      "id": 2824,
-      "name": "NAVY 26",
-      "nameAr": "نيفي 26",
-      "area": "El Sheikh Zayed",
-      "areaAr": "الشيخ زايد",
-      "developer": "Housing and Development Properties HDP",
-      "developerAr": "الاسكان و التعمير العقاري",
-      "imageUrl": "https://s3.eu-central-1.amazonaws.com/prod.images.cooingestate.com/launches/cover_images/6addda2eed41140720ecacaf/Minimalist%20NNVY%2026%20Branding%20Poster.png",
-      "minPrice": 1986000,
+      "id": 2827,
+      "name": "Katameya 40",
+      "nameAr": "قطامية 40",
+      "area": "New Cairo",
+      "areaAr": "القاهرة الجديدة",
+      "developer": "Katameya Group",
+      "developerAr": "قطامية جروب",
+      "imageUrl": "https://s3.eu-central-1.amazonaws.com/prod.images.cooingestate.com/launches/cover_images/6adf276eed41140720ef7fa6/Katameya%2040.jpg",
+      "minPrice": 11250000,
       "currency": "EGP",
-      "href": "https://www.nawy.com/compound/2824-navy-26-mall"
+      "href": "https://www.nawy.com/compound/2827-katameya-40"
     },
     {
       "id": 2796,
